@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #e7e6e6;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 5px 10px #808080;
+}
+
+.card__photo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 400px;
+}
+
+.card__photos {
+    position: relative;
+    width: calc((100% - 10px * (2 - 1)) / 2);
+    height: 150px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card__photos img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.card__photos:hover img {
+    transform: scale(1.1);
+}
+
+.card__photos::before {
+    content: "Ảnh";
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    background-color: #6bde6d;
+    color: white;
+    font-size: 12px;
+    z-index: 1;
+}
+
+.card__photos:nth-child(1)::before {
+    background-color: #14672f; 
+}
+
+.card__photos:nth-child(4)::before {
+    background-color: #14672f; 
+}
+
+
+
